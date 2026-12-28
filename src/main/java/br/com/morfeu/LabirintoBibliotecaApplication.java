@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BBotecaDosSonhosApplication {
+public class LabirintoBibliotecaApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(BBotecaDosSonhosApplication.class, args);
+        SpringApplication.run(LabirintoBibliotecaApplication.class, args);
     }
 
 }
